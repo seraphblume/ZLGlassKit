@@ -9,7 +9,8 @@ A small SwiftUI component kit showcasing the **iOS 26 Liquid Glass** design syst
 
 These components were generalized from the design system behind my SwiftUI apps and packaged as a clean, importable Swift Package — no third-party dependencies.
 
-> **Screenshot:** *add a capture from the Xcode preview or simulator here* — run the `ZLGlassKitDemo` preview.
+> **Screenshot:** <img width="880" height="1010" alt="ZLGlassKitPreview" src="https://github.com/user-attachments/assets/55a58803-8c4c-435f-ad28-d17e3d2592ba" />
+
 
 ## Requirements
 
