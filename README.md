@@ -60,4 +60,4 @@ RoundedRectangle(cornerRadius: 16).fill(.zephyrFlow)
 
 ## License
 
-MIT © Isael Ortega Martínez
+MIT © ZepheniaLabs
